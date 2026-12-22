@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Andrey Voitov · Game portfolio</title>
+  <meta name="description" content="Play 11 browser games by Andrey Voitov and watch short gameplay clips.">
+  <meta name="theme-color" content="#101115">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="games.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <header><div class="bar">
+    <a class="brand" href="#top"><img src="mark.svg" width="40" height="40" alt=""><span id="author"></span></a>
+    <nav>
+      <details id="picker">
+        <summary><span id="menuName"></span><span class="total">11</span><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></summary>
+        <div id="links"></div>
+      </details>
+      <div id="language"><a hreflang="en" href="?lang=en">EN</a><a hreflang="ru" href="?lang=ru">RU</a></div>
+    </nav>
+  </div></header>
+  <main id="top">
+    <div class="intro"><h1></h1><button id="motion" type="button"></button></div>
+    <div id="gallery"></div>
+  </main>
+  <footer><a id="up" href="#top"></a><a href="https://github.com/AndreyVoytov/game-portfolio">GitHub ↗</a></footer>
+</body>
+</html>
