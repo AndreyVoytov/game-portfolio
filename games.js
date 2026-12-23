@@ -5,7 +5,7 @@ const games = [
     "en": [
       "Vibe Island",
       "Adventure",
-      "Gather berries, upgrade your tools and repair a boat to explore the next island with your dog.",
+      "An experiment in combining the depth of Idle Outpost with the appeal of Pocket Land.",
       [
         "Learning to move",
         "The second island",
@@ -15,7 +15,7 @@ const games = [
     "ru": [
       "Vibe Island",
       "Приключения",
-      "Собирайте ягоды, улучшайте инструменты и почините катер, чтобы отправиться на новый остров вместе с собакой.",
+      "Попытка скрестить глубину Idle outpost с увлекательностью pocket land",
       [
         "Первая восьмёрка",
         "Второй остров",
@@ -29,7 +29,7 @@ const games = [
     "en": [
       "Arrows: Dream Home Design",
       "Puzzle & design",
-      "Find a way out for each arrow, then spend your earnings on restoring a family home.",
+      "A take on the popular arrow puzzle genre, with a home design metagame.",
       [
         "Pineapple puzzle",
         "Bathroom makeover",
@@ -39,7 +39,7 @@ const games = [
     "ru": [
       "Стрелки: дизайн дома мечты",
       "Головоломка и декор",
-      "Найдите выход для каждой стрелки и потратьте заработанные монеты на ремонт семейного дома.",
+      "Вариация на тему популярной головоломки «Стрелки» с метой про дизайн дома",
       [
         "Ананас из стрелок",
         "Ремонт ванной",
@@ -77,7 +77,7 @@ const games = [
     "en": [
       "Road of Fates 2.5D",
       "Strategy RPG",
-      "Drive a wagon through the mountains and choose a party for each automatic battle.",
+      "A linear RPG with strategy elements.",
       [
         "Snowy pass",
         "The werewolf",
@@ -87,7 +87,7 @@ const games = [
     "ru": [
       "Тракт Судеб 2.5D",
       "Тактическая RPG",
-      "Проведите повозку через перевал и подберите отряд для каждого автобоя.",
+      "Линейная РПГ игра с элементами стратегии",
       [
         "Снежный перевал",
         "Встреча с оборотнем",
@@ -101,7 +101,7 @@ const games = [
     "en": [
       "Cat Solitaire",
       "Card puzzle",
-      "Sort cards into categories to help a troupe of cats put on a show across 250 levels.",
+      "A Category Sort clone with a simple metagame about staging a fairy tale.",
       [
         "Sorting cards",
         "The first finale",
@@ -111,7 +111,7 @@ const games = [
     "ru": [
       "Cat Solitaire",
       "Карточная игра",
-      "Собирайте карты по категориям и помогите котам поставить спектакль. В игре 250 уровней.",
+      "Клон игры category sort с добавленной простой театральной сказочной метой",
       [
         "Сортировка карт",
         "Финал первой сцены",
@@ -125,7 +125,7 @@ const games = [
     "en": [
       "Blackwood",
       "Puzzle RPG",
-      "Build up your town and clear paths through arrow puzzles to help your heroes in battle.",
+      "A puzzle prototype with a metagame, built in one day.",
       [
         "The town",
         "Treasure chest",
@@ -135,7 +135,7 @@ const games = [
     "ru": [
       "Чернолесье",
       "Головоломка и RPG",
-      "Развивайте город и освобождайте пути на поле со стрелками, чтобы помочь героям в бою.",
+      "Прототип головоломки с метой, сделанный за один день",
       [
         "Город",
         "Бой за сундук",
@@ -149,7 +149,7 @@ const games = [
     "en": [
       "Zoo Arrows",
       "Zoo management",
-      "Free animals trapped in arrow mazes, give them a home and compete in the Grand Cup.",
+      "A casual arrow puzzle game with a zoo-themed metagame.",
       [
         "New arrivals",
         "Pony rescue",
@@ -159,7 +159,7 @@ const games = [
     "ru": [
       "Zoo Arrows",
       "Управление зоопарком",
-      "Спасайте животных из лабиринтов со стрелками, заселяйте зоопарк и участвуйте в турнирах.",
+      "Казуальная головоломка в жанре “стрелки” с зоопарк-метой",
       [
         "Новые обитатели",
         "Спасение пони",
@@ -173,7 +173,7 @@ const games = [
     "en": [
       "Mushrooms!",
       "Logic puzzle",
-      "Read the clues on a hexagonal board to find hidden mushrooms and meet the creatures of the forest.",
+      "An original Minesweeper-style puzzle with an adventure metagame.",
       [
         "Flower meadow",
         "The ladybug",
@@ -183,7 +183,7 @@ const games = [
     "ru": [
       "Грибы!",
       "Логическая игра",
-      "Ищите грибы по подсказкам на шестиугольном поле и знакомьтесь с обитателями леса.",
+      "Уникальная головоломка в стиле сапера с приключенческой метой",
       [
         "Цветочная поляна",
         "Божья коровка",
@@ -197,7 +197,7 @@ const games = [
     "en": [
       "Slot Goblin",
       "Merge RPG",
-      "Spin the reels and combine matching items to equip a goblin for the road ahead.",
+      "A slot-based RPG with merge-two mechanics.",
       [
         "Forest trail",
         "A lucky spin",
@@ -207,7 +207,7 @@ const games = [
     "ru": [
       "Slot Goblin",
       "RPG со слиянием",
-      "Крутите барабаны и объединяйте одинаковые предметы, чтобы снарядить гоблина в дорогу.",
+      "Рпг на базе слота с механикой “мердж2”",
       [
         "Лесная тропа",
         "Удачное вращение",
@@ -221,7 +221,7 @@ const games = [
     "en": [
       "Hollow Universe",
       "World exploration",
-      "Gather resources, build paths between islands and face the creatures that guard each region.",
+      "A My Little Universe clone reskinned in the style of Hollow Knight.",
       [
         "Twilight forest",
         "Crystal caves",
@@ -231,7 +231,7 @@ const games = [
     "ru": [
       "Hollow Universe",
       "Исследование мира",
-      "Добывайте ресурсы, прокладывайте пути между островами и сражайтесь с хранителями разных миров.",
+      "Рескин клона игры My Little Universe в стиле Hollow knight",
       [
         "Сумеречный лес",
         "Хрустальные пещеры",
@@ -245,7 +245,7 @@ const games = [
     "en": [
       "Warrior Girls",
       "Fantasy clicker",
-      "Break the spell binding the warriors, train your first recruit and rebuild the castle.",
+      "An early clicker prototype featuring scantily clad female warriors.",
       [
         "Breaking the spell",
         "Hero training",
@@ -255,7 +255,7 @@ const games = [
     "ru": [
       "Warrior Girls",
       "Фэнтези-кликер",
-      "Снимите заклятие с воительниц, обучите первую героиню и начните восстанавливать замок.",
+      "Сырой прототип кликера про полуголых девиц",
       [
         "Освобождение",
         "Прокачка героини",
