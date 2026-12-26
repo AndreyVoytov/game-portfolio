@@ -25,15 +25,15 @@ const games = [
   },
   {
     "id": "house",
-    "url": "https://gamesweb.website.yandexcloud.net/web-tf-game-arrows/distribs/local/",
+    "url": "https://andreyvoytov-arrows-reskin.pages.dev/?mod=anim&room=room1&test=1&full=1&dialogs=1&level=5&session=arrows-reskin-room1",
     "en": [
       "Arrows: Dream Home Design",
       "Puzzle & design",
       "A take on the popular arrow puzzle genre, with a home design metagame.",
       [
-        "Pineapple puzzle",
-        "Bathroom makeover",
-        "Halloween fair"
+        "Heart puzzle",
+        "Clearing the hallway",
+        "Decorating the hallway"
       ]
     ],
     "ru": [
@@ -41,9 +41,9 @@ const games = [
       "Головоломка и декор",
       "Вариация на тему популярной головоломки «Стрелки» с метой про дизайн дома",
       [
-        "Ананас из стрелок",
-        "Ремонт ванной",
-        "Ярмарка на Хэллоуин"
+        "Сердце из стрелок",
+        "Уборка в прихожей",
+        "Выбор декора"
       ]
     ]
   },
